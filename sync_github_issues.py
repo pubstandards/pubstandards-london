@@ -7,7 +7,7 @@ import ps
 from util import utc_now
 
 # Number of days before the next event that we should create an RSVP issue
-DAY_LIMIT = 14
+DAY_LIMIT = 25
 
 
 def main():
