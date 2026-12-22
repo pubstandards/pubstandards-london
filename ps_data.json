@@ -317,14 +317,14 @@
     },
     "2019-12-12": {
         "name": "Christmas Election Pub Standards CLXIX",
-	"location": "Craft Beer Co",
-	"address": "168 High Holborn, London WC1V 7AA",
+        "location": "Craft Beer Co",
+        "address": "168 High Holborn, London WC1V 7AA",
         "description": "Owing to the Sam Smiths phone ban, we will be meeting at the Bricklayers Arms for one pint between 18:30 and 19:00, then retiring to the Craft Beer Co where we can drown our sorrows / celebrate the election results [delete as applicable]."
     },
     "2020-02-13": {
         "name": "Pub Standards CLXXI",
-	"location": "Craft Beer Co",
-	"address": "168 High Holborn, London WC1V 7AA",
+        "location": "Craft Beer Co",
+        "address": "168 High Holborn, London WC1V 7AA",
         "description": "Owing to the Sam Smiths phone ban, we will be meeting at the Bricklayers Arms for one pint between 18:30 and 19:00, then retiring to the Craft Beer Co."
     },
     "2021-09-04": {
@@ -363,5 +363,11 @@
         "address": "141 Dames Road, London E7 0DZ",
         "description": "Apparently they serve beer outside Zone 1 (to the East!)",
         "starts": "19:00"
+    },
+    "2027-01-14": {
+        "name": "Pub Standards CC",
+        "location": "The Bricklayers Arms",
+        "address": "31 Gresse Street, London W1T 1QS",
+        "description": "For Pub Standards 200, we return once more to the Bricklayers Arms!"
     }
 }
